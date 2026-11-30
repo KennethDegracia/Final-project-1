@@ -1,0 +1,13 @@
+[project]
+name = "neural-magic"
+version = "1.0.0"
+description = "Juego de memoria magico"
+requires-python = ">=3.12"
+dependencies = [
+    "flet",
+    "flet-audio",
+]
+
+[tool.flet]
+org = "com.juniorsam"
+product = "Neural Magic"
