@@ -157,7 +157,7 @@ async def main(page: ft.Page):
                 bgcolor="#263B82F6",
                 border=ft.Border.all(1.5, "#60A5FA"),
                 shadow=ft.BoxShadow(blur_radius=15, color="#803B82F6"),
-                content=ft.Icon(ft.Icons.PSYCHOLOGY, size=34, color="#67E8F9"),
+                content=ft.Icon(ft.Icons.WHATSHOT, size=34, color="#67E8F9"),
             ),
             ft.Text(
                 "Neural Magic",
@@ -681,7 +681,7 @@ async def main(page: ft.Page):
                     spacing=10,
                     tight=True,
                     controls=[
-                        ft.Icon(ft.Icons.EMOJI_EVENTS, size=22, color="#FACC15"),
+                        ft.Icon(ft.Icons.ALL_INCLUSIVE, size=18, color="#D8B4FE"),
                         banner_txt,
                     ],
                 ),
@@ -782,7 +782,7 @@ async def main(page: ft.Page):
             border=ft.Border.all(2, "#241D17"),
             on_click=on_click,
             content=ft.Text(
-                text, size=16, weight=ft.FontWeight.BOLD, color="#E2D6BB"
+                text, size=13, weight=ft.FontWeight.NORMAL, color="#E2D6BB"
             ),
         )
 
@@ -848,7 +848,7 @@ async def main(page: ft.Page):
             ft.Text("Choose a difficulty", size=14, color="#E2D6BB"),
             *[
                 stone_btn(
-                    f"{name} · {pairs * 2} cards · {max_m} Mana",
+                    f"{name} · {pairs * 2} cards",
                     lambda e, n=name: start_level(n),
                 )
                 for name, (cols, pairs, max_m) in LEVELS.items()
