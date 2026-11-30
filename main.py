@@ -32,11 +32,11 @@ IMAGENES = [
 
 CARD_BACK_LOGO = "logo.png"
 
-# Imagen de fondo del menú (colócala en assets/)
+# Imagen de fondo del menú
 MENU_BG = "menu_bg.png"
 
-# Coloca aquí el nombre de tu imagen de fondo (dentro de assets/) para cada nivel.
-# Si dejas None o "" en algún nivel, se usará el degradado morado/azul por defecto.
+# Coloca aquí el nombre de tu imagen de fondo para cada nivel.
+# Si dejas None o "" en algún nivel usará el degradado morado/azul por defecto.
 LEVEL_BACKGROUNDS = {
     "Easy": "nivel 1.jpg",
     "Medium": "nivel 2.jpg",
@@ -720,7 +720,7 @@ async def main(page: ft.Page):
                 alignment=ft.Alignment.CENTER,
                 tooltip="Main Menu",
                 on_click=lambda e: show_menu(),
-                content=ft.Icon(ft.Icons.HOME, size=22, color=ft.Colors.WHITE),
+                content=ft.Icon(ft.Icons.HOME, size=22, color=ft.Colors.WHITE)
             ),
         ],
     )
